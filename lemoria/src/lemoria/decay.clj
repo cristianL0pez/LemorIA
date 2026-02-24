@@ -1,6 +1,6 @@
-(ns mnemos.decay
+(ns lemoria.decay
   "Temporal decay over memory weights."
-  (:require [mnemos.utils :as u]))
+  (:require [lemoria.utils :as u]))
 
 (defn decay-weight [weight days rate floor]
   (max floor (* weight (- 1.0 (* days rate)))))

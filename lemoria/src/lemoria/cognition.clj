@@ -1,8 +1,8 @@
-(ns mnemos.cognition
+(ns lemoria.cognition
   "Pure cognitive orchestration: create episodes, decay, and consolidate."
-  (:require [mnemos.consolidate :as consolidate]
-            [mnemos.decay :as decay]
-            [mnemos.utils :as u]))
+  (:require [lemoria.consolidate :as consolidate]
+            [lemoria.decay :as decay]
+            [lemoria.utils :as u]))
 
 (defn create-episode [prompt response config]
   {:id (str (java.util.UUID/randomUUID))

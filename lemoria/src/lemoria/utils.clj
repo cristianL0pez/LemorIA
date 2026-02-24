@@ -1,4 +1,4 @@
-(ns mnemos.utils
+(ns lemoria.utils
   "Utility helpers for deterministic text processing and timestamps."
   (:require [clojure.string :as str]))
 

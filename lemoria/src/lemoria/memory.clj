@@ -1,4 +1,4 @@
-(ns mnemos.memory
+(ns lemoria.memory
   "I/O boundary for EDN persistence. Keeps filesystem concerns out of cognition modules."
   (:require [clojure.edn :as edn]
             [clojure.java.io :as io]))
