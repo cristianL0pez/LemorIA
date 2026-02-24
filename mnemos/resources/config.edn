@@ -1,0 +1,20 @@
+{:llm {:provider :openai
+       :model "gpt-4o-mini"
+       :temperature 0.2
+       :max-tokens 500
+       :api-base "https://api.openai.com/v1"
+       :api-key-env "OPENAI_API_KEY"}
+ :memory {:initial-weight 1.0
+          :max-export-chars 6000
+          :token-min-length 4
+          :top-semantic-limit 8
+          :active-project-limit 5}
+ :thresholds {:semantic 2.0
+              :identity 3.0}
+ :decay {:enabled true
+         :rate-per-day 0.03
+         :floor 0.2}
+ :consolidation {:repetition-boost 0.4
+                 :min-token-frequency 2
+                 :max-keywords 8}
+ :identity {:stable-flags #{:core-value :long-term-goal :operating-principle}}}
