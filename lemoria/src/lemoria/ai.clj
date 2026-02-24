@@ -1,4 +1,4 @@
-(ns mnemos.ai
+(ns lemoria.ai
   "LLM provider abstraction (OpenAI default)."
   (:require [clojure.data.json :as json]))
 

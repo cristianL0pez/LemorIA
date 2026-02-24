@@ -1,6 +1,6 @@
-(ns mnemos.similarity
+(ns lemoria.similarity
   "Basic lexical overlap similarity for recurrence detection."
-  (:require [mnemos.utils :as u]))
+  (:require [lemoria.utils :as u]))
 
 (defn token-set [text min-len]
   (set (u/tokenize text min-len)))

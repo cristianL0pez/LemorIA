@@ -1,7 +1,7 @@
-(ns mnemos.export
+(ns lemoria.export
   "Build compact reinjection context for any downstream LLM."
   (:require [clojure.string :as str]
-            [mnemos.utils :as u]))
+            [lemoria.utils :as u]))
 
 (defn- rank-by-weight [entries]
   (sort-by :weight > entries))

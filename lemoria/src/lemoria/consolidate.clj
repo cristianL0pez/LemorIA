@@ -1,7 +1,7 @@
-(ns mnemos.consolidate
+(ns lemoria.consolidate
   "Consolidation rules: recurrence boosts and promotions to semantic/identity stores."
-  (:require [mnemos.similarity :as sim]
-            [mnemos.utils :as u]))
+  (:require [lemoria.similarity :as sim]
+            [lemoria.utils :as u]))
 
 (defn- episode-text [{:keys [prompt response]}]
   (str prompt " " response))

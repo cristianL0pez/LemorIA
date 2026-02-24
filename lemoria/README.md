@@ -39,7 +39,7 @@ LemorIA implementa un **Segundo Cerebro Cognitivo Personal** en Clojure CLI con 
 ## Instalación
 
 ```bash
-cd mnemos
+cd lemoria
 clj -M:run export
 ```
 
@@ -76,7 +76,7 @@ clj -M:run export
 ## Arquitectura interna
 
 ```
-mnemos/
+lemoria/
 ├── deps.edn
 ├── README.md
 ├── resources/
@@ -84,7 +84,7 @@ mnemos/
 │   ├── semantic.edn
 │   ├── identity.edn
 │   └── config.edn
-└── src/mnemos/
+└── src/lemoria/
     ├── core.clj
     ├── memory.clj
     ├── consolidate.clj

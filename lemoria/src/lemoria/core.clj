@@ -1,10 +1,10 @@
-(ns mnemos.core
+(ns lemoria.core
   (:gen-class)
   (:require [clojure.string :as str]
-            [mnemos.ai :as ai]
-            [mnemos.cognition :as cog]
-            [mnemos.export :as ex]
-            [mnemos.memory :as mem]))
+            [lemoria.ai :as ai]
+            [lemoria.cognition :as cog]
+            [lemoria.export :as ex]
+            [lemoria.memory :as mem]))
 
 (defn- base-dir []
   (or (System/getenv "LEMORIA_HOME")
